@@ -1,0 +1,23 @@
+name = "erdos875-partial"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Checker"
+
+[[lean_lib]]
+name = "Soundness"
+
+[[lean_lib]]
+name = "Finite"
+
+[[lean_lib]]
+name = "Search"
+globs = ["Search.+"]
+leanOptions.Elab.async = false  # needs far less memory
+
+[[lean_lib]]
+name = "Solution"
